@@ -57,8 +57,13 @@ h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:12px}
 .fig{width:62%;height:auto;stroke:var(--rose);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .rings .fig{position:absolute;left:50%;top:50%;width:190px;transform:translate(-50%,-50%);z-index:2}
 .photo .fig{width:70%;opacity:.9}
+.hero-photo{position:absolute;right:10px;top:50%;width:300px;aspect-ratio:3/4;object-fit:cover;border-radius:200px 200px 24px 24px;transform:translateY(-50%);z-index:1}
+.photo-img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 85%;border-radius:200px 200px 24px 24px}
+.band{padding:0 0 80px}
+.band img{display:block;width:100%;aspect-ratio:16/7;object-fit:cover;object-position:50% 45%;border-radius:28px 28px 28px 4px}
+.baby{display:block;width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:55% 45%;margin:0 auto 28px;border:6px solid var(--bg)}
 footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center;border-top:1px solid var(--line)}
-@media (max-width:760px){.rings .fig{width:140px}.row,.two{grid-template-columns:1fr}.rings{width:380px;height:380px;right:-160px;opacity:.6}.hero{padding:40px 0 64px}section{padding:56px 0}}
+@media (max-width:760px){.hero-photo{position:static;transform:none;width:min(100%,320px);margin-top:44px;display:block}.band{padding-bottom:56px}.band img{aspect-ratio:4/3}.rings .fig{width:140px}.row,.two{grid-template-columns:1fr}.rings{width:380px;height:380px;right:-160px;opacity:.6}.hero{padding:40px 0 64px}section{padding:56px 0}}
 </style>
 </head>
 <body>
@@ -69,10 +74,11 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center;borde
   <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#pacotes">Pacotes</a><a href="#parto">Fisiologia do parto</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
 </header>
 <div class="hero" id="topo">
-  <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><svg class="fig" viewBox="0 0 200 300"><use href="#g"/></svg></div>
+  <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <h1>Seu parto, <em>suas</em> escolhas.</h1>
   <p>Acompanhamento de doula na gestação, no parto e no pós-parto, em Florianópolis e arredores. Informação, presença e cuidado para você decidir com segurança.</p>
   <a class="btn" href="https://wa.me/55SEUNUMERO" target="_blank" rel="noopener">Conversar no WhatsApp</a>
+  <img class="hero-photo" src="assets/img/imggravida2.jpg" alt="Silhueta de uma gestante ao pôr do sol">
 </div>
 </div>
 
@@ -99,8 +105,10 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center;borde
   </div>
 </div></section>
 
+<section class="band"><div class="wrap"><img src="assets/img/gravida.jpg" alt="Gestante com as mãos na barriga ao pôr do sol"></div></section>
+
 <section class="alt" id="parto"><div class="wrap two">
-  <div class="photo" role="img" aria-label="Espaço para foto"><svg class="fig" viewBox="0 0 200 300"><use href="#g"/></svg></div>
+  <img class="photo-img" src="assets/img/img1gravida.jpg" alt="Gestante deitada em frente a uma cachoeira, em preto e branco">
   <div>
     <h2>Fisiologia do parto</h2>
     <p class="lead" style="margin-bottom:16px">Entender como o corpo funciona é o primeiro passo para confiar nele.</p>
@@ -118,6 +126,7 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center;borde
 </div></section>
 
 <section class="alt cta" id="contato"><div class="wrap">
+  <img class="baby" src="assets/img/bb.jpg" alt="Recém-nascido dormindo">
   <h2>Vamos conversar sobre o seu parto?</h2>
   <p>Me chame no WhatsApp e conte em que momento da gestação você está. Respondo com carinho e sem compromisso.</p>
   <a class="btn" href="https://wa.me/55SEUNUMERO" target="_blank" rel="noopener">Chamar no WhatsApp</a>
