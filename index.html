@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Marina | Doula em Florianópolis | Gestação, parto e pós-parto</title>
+<meta name="claude:search" content="Site de apresentação de uma doula e educadora perinatal em Florianópolis. Mostra pacotes de acompanhamento, serviços como plano de parto, rebozo, amamentação e pós-parto, e leva a pessoa ao WhatsApp. Visual clean em branco gelo e cinza azulado, com ilustração suave de gestante.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FCFDFD;--surface:#F2F5F7;color-scheme:light;--ink:#222A2F;--muted:#5E6B73;--plum:#2E3B44;--rose:#6F8794;--on-plum:#F7F9FA;--line:#D5DDE1;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark) and (min-width:99999px){:root:not([data-theme="light"]){--bg:#14191C;--surface:#1C2327;--ink:#EEF2F4;--muted:#9FADB5;--plum:#C9D6DD;--rose:#9DB4C0;--on-plum:#14191C;--line:#2D373D;color-scheme:dark}}
+:root[data-theme="off"]{--bg:#14191C;--surface:#1C2327;--ink:#EEF2F4;--muted:#9FADB5;--plum:#C9D6DD;--rose:#9DB4C0;--on-plum:#14191C;--line:#2D373D;color-scheme:dark}
+html{background:var(--bg);scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;flex-wrap:wrap;gap:12px}
+.logo{font-family:Fraunces,serif;font-size:1.25rem;text-decoration:none}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--muted);font-size:.95rem}
+nav a:hover{color:var(--ink)}
+.hero{position:relative;overflow:hidden;padding:72px 0 96px}
+.hero h1{font-size:clamp(2.8rem,9vw,6.4rem);letter-spacing:-.02em;max-width:11ch;position:relative;z-index:1}
+.hero h1 em{font-style:italic;color:var(--rose)}
+.hero p{max-width:46ch;font-size:1.15rem;color:var(--muted);position:relative;z-index:1;margin:28px 0 36px}
+.rings{position:absolute;right:-120px;top:50%;width:560px;height:560px;transform:translateY(-50%);pointer-events:none}
+.rings i{position:absolute;inset:0;border:1.5px solid var(--rose);border-radius:50%;opacity:.35;animation:breathe 7s ease-in-out infinite}
+.rings i:nth-child(2){inset:70px;animation-delay:.6s;opacity:.5}
+.rings i:nth-child(3){inset:140px;animation-delay:1.2s;opacity:.7}
+.rings i:nth-child(4){inset:210px;background:var(--surface);opacity:1;animation-delay:1.8s}
+@keyframes breathe{50%{transform:scale(1.06)}}
+@media (prefers-reduced-motion:reduce){.rings i{animation:none}html{scroll-behavior:auto}}
+.btn{display:inline-block;background:var(--plum);color:var(--on-plum);padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:500}
+.btn:hover{background:var(--ink);color:var(--bg)}
+section{padding:80px 0}
+h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:12px}
+.lead{color:var(--muted);max-width:56ch;margin:0 0 40px}
+.alt{background:var(--surface)}
+.list{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:12px 40px;padding:28px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:1.5rem}
+.row p{margin:0;color:var(--muted)}
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.pk div{border:1.5px solid var(--line);border-radius:28px 28px 28px 4px;padding:28px;background:var(--bg)}
+.pk h3{font-size:1.4rem;margin-bottom:8px}
+.pk p{margin:0;color:var(--muted);font-size:.97rem}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;align-items:center}
+.photo{aspect-ratio:4/5;border-radius:200px 200px 24px 24px;background:var(--surface);border:1.5px solid var(--line);display:grid;place-items:center;text-align:center;color:var(--muted);padding:24px;font-size:.95rem}
+.alt .photo{background:var(--bg)}
+.cta{text-align:center}
+.cta h2{max-width:18ch;margin:0 auto 16px}
+.cta p{color:var(--muted);margin:0 auto 32px;max-width:46ch}
+.fig{width:62%;height:auto;stroke:var(--rose);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rings .fig{position:absolute;left:50%;top:50%;width:190px;transform:translate(-50%,-50%);z-index:2}
+.photo .fig{width:70%;opacity:.9}
+footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center;border-top:1px solid var(--line)}
+@media (max-width:760px){.rings .fig{width:140px}.row,.two{grid-template-columns:1fr}.rings{width:380px;height:380px;right:-160px;opacity:.6}.hero{padding:40px 0 64px}section{padding:56px 0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="g" viewBox="0 0 200 300"><circle cx="100" cy="40" r="18"/><path d="M84 30C80 18 94 8 106 14"/><path d="M93 58C80 100 78 140 86 175C90 200 88 240 86 285"/><path d="M108 58C118 80 126 100 128 118C172 125 178 192 132 206C118 216 116 250 118 285"/><path d="M112 160C124 150 140 152 146 166"/></symbol></svg>
+<div class="wrap">
+<header>
+  <a class="logo" href="#topo">Marina</a>
+  <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#pacotes">Pacotes</a><a href="#parto">Fisiologia do parto</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+</header>
+<div class="hero" id="topo">
+  <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><svg class="fig" viewBox="0 0 200 300"><use href="#g"/></svg></div>
+  <h1>Seu parto, <em>suas</em> escolhas.</h1>
+  <p>Acompanhamento de doula na gestação, no parto e no pós-parto, em Florianópolis e arredores. Informação, presença e cuidado para você decidir com segurança.</p>
+  <a class="btn" href="https://wa.me/55SEUNUMERO" target="_blank" rel="noopener">Conversar no WhatsApp</a>
+</div>
+</div>
+
+<section class="alt" id="servicos"><div class="wrap">
+  <h2>Como posso te acompanhar</h2>
+  <p class="lead">Cada serviço pode ser contratado dentro de um pacote ou separadamente.</p>
+  <div class="list">
+    <div class="row"><h3>Criação do plano de parto</h3><p>Montamos juntas um documento claro com os seus desejos para o parto e o nascimento, pronto para ser apresentado à equipe.</p></div>
+    <div class="row"><h3>Técnicas de alívio da dor</h3><p>Respiração, massagem, posições, água e outros recursos para atravessar as contrações com mais conforto e confiança.</p></div>
+    <div class="row"><h3>Amamentação e cuidados com o recém-nascido</h3><p>Orientação sobre pega, posições, banho, sono e os primeiros dias com o bebê.</p></div>
+    <div class="row"><h3>Sobada de útero e rebozo</h3><p>Práticas tradicionais de cuidado com o corpo, feitas com o rebozo, para soltar tensões e acolher a gestante.</p></div>
+    <div class="row"><h3>Pós-parto</h3><p>Apoio nas primeiras semanas, com auxílio na amamentação e escuta para as mudanças da nova rotina.</p></div>
+    <div class="row"><h3>Fechamento do corpo (cierre de matriz)</h3><p>Ritual de encerramento do ciclo do parto, para acolher o corpo e honrar a travessia que você viveu.</p></div>
+  </div>
+</div></section>
+
+<section id="pacotes"><div class="wrap">
+  <h2>Pacotes integrais</h2>
+  <p class="lead">Acompanhamento completo, do pré-natal ao pós-parto. Escolha o pacote que combina com o seu momento.</p>
+  <div class="pk">
+    <div><h3>[Pacote 1]</h3><p>Tipos de pacote e o que inclui: texto a combinar com a doula.</p></div>
+    <div><h3>[Pacote 2]</h3><p>Tipos de pacote e o que inclui: texto a combinar com a doula.</p></div>
+    <div><h3>[Pacote 3]</h3><p>Tipos de pacote e o que inclui: texto a combinar com a doula.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="parto"><div class="wrap two">
+  <div class="photo" role="img" aria-label="Espaço para foto"><svg class="fig" viewBox="0 0 200 300"><use href="#g"/></svg></div>
+  <div>
+    <h2>Fisiologia do parto</h2>
+    <p class="lead" style="margin-bottom:16px">Entender como o corpo funciona é o primeiro passo para confiar nele.</p>
+    <p>Nos encontros, explicamos o que acontece em cada fase do trabalho de parto, como os hormônios atuam e o que ajuda o processo a fluir. Com esse conhecimento, você e sua família chegam ao parto mais tranquilos e preparados para decidir.</p>
+  </div>
+</div></section>
+
+<section id="sobre"><div class="wrap two">
+  <div>
+    <h2>Sobre mim</h2>
+    <p>Marina é doula e educadora perinatal em Florianópolis. Aqui entra a história dela, a formação e há quantos anos acompanha famílias.</p>
+    <p>Acredito que informação e acolhimento fazem toda a diferença para viver o parto do seu jeito.</p>
+  </div>
+  <div class="photo" role="img" aria-label="Espaço para foto"><svg class="fig" viewBox="0 0 200 300"><use href="#g"/></svg></div>
+</div></section>
+
+<section class="alt cta" id="contato"><div class="wrap">
+  <h2>Vamos conversar sobre o seu parto?</h2>
+  <p>Me chame no WhatsApp e conte em que momento da gestação você está. Respondo com carinho e sem compromisso.</p>
+  <a class="btn" href="https://wa.me/55SEUNUMERO" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div></section>
+
+<footer><div class="wrap">Marina · Doula e educadora perinatal · Florianópolis, SC</div></footer>
+</body>
+</html>
